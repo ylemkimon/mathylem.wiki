@@ -66,7 +66,7 @@ A stripped-down version of the demo page would look like:
 
   There are multiple configuration options and CSS classes that can be
   used to customise the appearance of the editor.  See [the
-  documentation](style).
+  documentation](CSS-styling).
 
 ## Editor usage
 
@@ -102,12 +102,12 @@ order to see your changes reflected in the page.
 
 ## Further documentation
 
-* [The Javascript API for controlling the editor](editor_api)
-* [The Javascript APIs for document manipulation, on-screen keyboard, and rendering](other_api)
-* [Editor styling options](style)
-* [The JSON specification used to describe available symbols](symbols)
-* [The XML format used to represent expressions](format)
-* [Editor internals](internals)
+* [The Javascript API for controlling the editor](Editor-API-reference)
+* [The Javascript APIs for document manipulation, on-screen keyboard, and rendering](Auxiliary-APIs)
+* [Editor styling options](CSS-styling)
+* [The JSON specification used to describe available symbols](Symbol-definition-reference)
+* [The XML format used to represent expressions](XML-data-format)
+* [Editor internals](Internals)
 
 ## License
 
