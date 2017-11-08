@@ -1,7 +1,5 @@
 # MathYlem
 
-## Synopsis
-
 MathYlem is a Javascript-based WYSIWYG editor for mathematics whose
 content is stored in an XML format that makes MathYlem mathematical
 expressions **searchable**, **parseable**, and **renderable**.
